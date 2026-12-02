@@ -1,7 +1,7 @@
 ---
 title: "All I Want for Christmas Is Statistical Significance"
 author: "Isabelle Stephen"
-pubDate: 2026-12-01
+pubDate: 2026-12-01T00:00:00-05:00
 description: "Why early A/B test winners often fade, and how to plan, read, and explain tests in SitecoreAI."
 authorImage: "@/assets/authors/isabelle-stephen.jpg"
 authorUrl: "https://www.linkedin.com/in/issy-stephen-834053197/"

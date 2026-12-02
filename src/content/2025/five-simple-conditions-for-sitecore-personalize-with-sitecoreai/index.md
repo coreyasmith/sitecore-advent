@@ -1,7 +1,7 @@
 ---
 title: "Launch Faster: 5 Simple Conditions for Sitecore Personalize with SitecoreAI"
 author: "Dylan Young"
-pubDate: 2025-12-10
+pubDate: 2025-12-10T00:00:00-05:00
 description: "Copy-paste custom conditions for Sitecore Personalize to supercharge SitecoreAI personalization."
 authorImage: "@/assets/authors/dylan-young.jpg"
 authorUrl: "https://www.linkedin.com/in/dylanyoung/"

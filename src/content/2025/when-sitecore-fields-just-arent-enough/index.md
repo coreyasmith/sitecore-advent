@@ -1,7 +1,7 @@
 ---
 title: "When Sitecore Fields Just Aren't Enough"
 author: "Nona Dzhurkova"
-pubDate: 2025-12-21
+pubDate: 2025-12-21T00:00:00-05:00
 description: "Simplify Sitecore templates with a hybrid data architecture for dynamic product comparisons."
 authorImage: "@/assets/authors/nona-dzhurkova.jpg"
 authorUrl: "https://www.linkedin.com/in/nona-dzhurkova-3221b812/"

@@ -1,7 +1,7 @@
 ---
 title: "Deck the Data Halls: Building a Sitecore CDP Model That Delivers All Year Long"
 author: "Tiffany Laster"
-pubDate: 2025-12-01
+pubDate: 2025-12-01T00:00:00-05:00
 description: "Unwrap the gift of personalization with a Sitecore CDP strategy that shines beyond the holidays."
 authorImage: "@/assets/authors/tiffany-laster.jpg"
 authorUrl: "https://www.linkedin.com/in/tiffanylaster115/"

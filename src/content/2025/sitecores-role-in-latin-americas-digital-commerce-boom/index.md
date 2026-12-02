@@ -1,7 +1,7 @@
 ---
 title: "The Power of Personalization: Sitecore's Role in Latin America's Digital Commerce Boom"
 author: "Andrea Rosero Vela"
-pubDate: 2025-12-11
+pubDate: 2025-12-11T00:00:00-05:00
 description: "How Sitecore CDP and Personalize fueled a Latin American airline's digital commerce success."
 authorImage: "@/assets/authors/andrea-rosero-vela.jpg"
 authorUrl: "https://www.linkedin.com/in/andrea-rosero-vela"

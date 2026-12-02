@@ -1,7 +1,7 @@
 ---
 title: "From Idea to Marketplace: Designing a Presets Module for SitecoreAI"
 author: "David San Filippo"
-pubDate: 2025-12-25
+pubDate: 2025-12-25T00:00:00-05:00
 description: "Designing a rendering parameter preset module for SitecoreAI with the Marketplace SDK."
 authorImage: "@/assets/authors/david-san-filippo.jpg"
 authorUrl: "https://www.linkedin.com/in/david-san-filippo/"

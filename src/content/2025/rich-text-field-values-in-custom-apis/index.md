@@ -1,7 +1,7 @@
 ---
 title: "How to Expose Sitecore Rich Text Field Values Properly in Your Custom APIs"
 author: "Peter Prochazka"
-pubDate: 2025-12-16
+pubDate: 2025-12-16T00:00:00-05:00
 description: "Fix broken Rich Text links in custom Sitecore APIs with the renderField pipeline solution."
 authorImage: "@/assets/authors/peter-prochazka.jpg"
 authorUrl: "https://www.linkedin.com/in/chorpo"

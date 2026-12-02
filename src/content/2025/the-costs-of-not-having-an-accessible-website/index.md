@@ -1,7 +1,7 @@
 ---
 title: "What Are the Costs of NOT Having an Accessible Website and Why Should You Care"
 author: "Anna Pokorná"
-pubDate: 2025-12-19
+pubDate: 2025-12-19T00:00:00-05:00
 description: "Explore the legal risks, business costs, and benefits of making your website accessible."
 authorImage: "@/assets/authors/anna-pokorna.jpg"
 authorUrl: "https://www.linkedin.com/in/anna-pokorn%C3%A1-214017a5/"

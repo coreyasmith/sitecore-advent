@@ -1,7 +1,7 @@
 ---
 title: "Sitecore Community: Where Passion Meets Opportunity"
 author: "Tamas Varga"
-pubDate: 2025-12-26
+pubDate: 2025-12-26T00:00:00-05:00
 description: "Discover the vibrant Sitecore Community of 30,000+ passionate developers, marketers, and MVPs."
 authorImage: "@/assets/authors/tamas-varga.jpg"
 authorUrl: "https://www.linkedin.com/in/vargat/"

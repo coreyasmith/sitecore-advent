@@ -1,7 +1,7 @@
 ---
 title: "Sitecore Search Suggestions: What You Might Be Missing"
 author: "Tobias Studer"
-pubDate: 2025-12-18
+pubDate: 2025-12-18T00:00:00-05:00
 description: "Learn to configure autocomplete and exact-match suggestions in Sitecore Search the right way."
 authorImage: "@/assets/authors/tobias-studer.jpg"
 authorUrl: "https://www.linkedin.com/in/tobiasstuder"

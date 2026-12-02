@@ -1,7 +1,7 @@
 ---
 title: "SitecoreAI Has Arrived: A New Chapter after Stream"
 author: "Cade Whitbourn"
-pubDate: 2025-12-13
+pubDate: 2025-12-13T00:00:00-05:00
 description: "Stream ends, SitecoreAI begins. A fundamental shift to AI-native across the platform."
 authorImage: "@/assets/authors/cade-whitbourn.jpg"
 authorUrl: "https://www.linkedin.com/in/cadewhitbourn/"

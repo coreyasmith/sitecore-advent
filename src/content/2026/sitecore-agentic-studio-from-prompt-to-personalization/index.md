@@ -1,7 +1,7 @@
 ---
 title: "Sitecore Agentic Studio: From Prompt to Personalization"
 author: "Freddy Rueda"
-pubDate: 2026-12-02
+pubDate: 2026-12-02T00:00:00-05:00
 description: "Build an Agentic Studio agent that creates personalization variants, then call it from a workflow agent."
 authorImage: "@/assets/authors/freddy-rueda.jpg"
 authorUrl: "https://www.linkedin.com/in/freddyruedabarros/"

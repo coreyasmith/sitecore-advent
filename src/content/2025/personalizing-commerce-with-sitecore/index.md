@@ -1,7 +1,7 @@
 ---
 title: "From Carts to Clicks: Personalizing Commerce with Sitecore"
 author: "Hetal Dave"
-pubDate: 2025-12-23
+pubDate: 2025-12-23T00:00:00-05:00
 description: "Solve cart abandonment, low AOV, and retention with Sitecore Personalize. Start small, scale smart."
 authorImage: "@/assets/authors/hetal-dave.jpg"
 authorUrl: "https://www.linkedin.com/in/hdave/"

@@ -1,7 +1,7 @@
 ---
 title: "A Journey to Improve Your Sitecore Request Performance Without Getting a Nervous Breakdown"
 author: "Adam Najmanowicz"
-pubDate: 2025-12-08
+pubDate: 2025-12-08T00:00:00-05:00
 description: "Profile Sitecore requests smarter with JetBrains dotTrace API and custom pipelines."
 authorImage: "@/assets/authors/adam-najmanowicz.jpg"
 authorUrl: "https://www.linkedin.com/in/najmanowicz/"

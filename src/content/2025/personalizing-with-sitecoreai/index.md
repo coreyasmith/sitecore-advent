@@ -1,7 +1,7 @@
 ---
 title: "Personalizing with SitecoreAI"
 author: "Jaina Baumgartner"
-pubDate: 2025-12-07
+pubDate: 2025-12-07T00:00:00-05:00
 description: "Learn SitecoreAI personalization from basic rules to AI-powered experiences with Personalize."
 authorImage: "@/assets/authors/jaina-baumgartner.jpg"
 authorUrl: "https://www.linkedin.com/in/jainasangtani/"

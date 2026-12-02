@@ -1,7 +1,7 @@
 ---
 title: "Connect Yourself: No Code Boils Memories"
 author: "Rodrigo Peplau"
-pubDate: 2025-12-04
+pubDate: 2025-12-04T00:00:00-05:00
 description: "From MSX computers to Sitecore Connect: a developer reflects on code, community, and change."
 authorImage: "@/assets/authors/rodrigo-peplau.jpg"
 authorUrl: "https://www.linkedin.com/in/rodrigopeplau/"
