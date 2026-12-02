@@ -12,7 +12,7 @@ type Props = CollectionEntry<'advent2025' | 'advent2026'>['data'] & {
 const { title, author, pubDate, description, authorImage, authorUrl, socialImage, year } = Astro.props;
 ---
 
-<Layout title={title} description={description} image={socialImage} enableSnowfall={false} year={year}>
+<Layout title={title} description={description} image={socialImage} author={author} pubDate={pubDate} enableSnowfall={false} year={year}>
   <article class="bg-surface/90 rounded-2xl p-8 shadow-lg">
     <h1 class="text-3xl font-bold mb-4">{title}</h1>
 

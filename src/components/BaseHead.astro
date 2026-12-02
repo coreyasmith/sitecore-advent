@@ -13,6 +13,9 @@ interface Props {
 	title?: string;
 	description?: string;
 	image?: ImageMetadata;
+	/** A post's author; with pubDate, the page is shared as an article */
+	author?: string;
+	pubDate?: Date;
 }
 
 // The newest year's calendar is the home page and is also at /<year>/. That copy names the
@@ -20,7 +23,7 @@ interface Props {
 const path = Astro.url.pathname === `/${CALENDAR_YEARS[0]}/` ? '/' : Astro.url.pathname;
 const canonicalURL = new URL(path, Astro.site);
 
-const { title = SITE_TITLE, description = SITE_DESCRIPTION, image = social } = Astro.props;
+const { title = SITE_TITLE, description = SITE_DESCRIPTION, image = social, author, pubDate } = Astro.props;
 
 const pageTitle = title === SITE_TITLE ? SITE_TITLE : `${title} | ${SITE_TITLE}`;
 ---
@@ -47,14 +50,16 @@ const pageTitle = title === SITE_TITLE ? SITE_TITLE : `${title} | ${SITE_TITLE}`
 <title>{pageTitle}</title>
 <meta name="title" content={pageTitle} />
 <meta name="description" content={description} />
+{author && <meta name="author" content={author} />}
 
 <!-- Open Graph / Facebook -->
-<meta property="og:type" content="website" />
+<meta property="og:type" content={pubDate ? 'article' : 'website'} />
 <meta property="og:site_name" content={SITE_TITLE} />
 <meta property="og:url" content={Astro.url} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 <meta property="og:image" content={new URL(image.src, Astro.url)} />
+{pubDate && <meta property="article:published_time" content={pubDate.toISOString()} />}
 
 <!-- Twitter -->
 <meta property="twitter:card" content="summary_large_image" />

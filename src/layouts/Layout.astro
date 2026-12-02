@@ -8,7 +8,7 @@ import Analytics from "@/components/Analytics.astro";
 import { CALENDAR_YEARS } from "@/utils/calendar";
 
 // `year` is the calendar the page belongs to; the header's year menu shows it
-const { title, description, image, enableSnowfall = true, year } = Astro.props;
+const { title, description, image, author, pubDate, enableSnowfall = true, year } = Astro.props;
 
 // The page wears its year's theme (see global.css); a page outside any year wears the newest's
 const theme = year ?? CALENDAR_YEARS[0];
@@ -21,7 +21,7 @@ const snowbank = enableSnowfall && theme === 2026;
     stops 5rem short of the bottom of the window, clear of the snowbank and the people on it */}
 <html lang="en" data-theme={theme} class:list={{ "scroll-pb-20": snowbank }}>
 <head>
-  <BaseHead title={title} description={description} image={image} />
+  <BaseHead title={title} description={description} image={image} author={author} pubDate={pubDate} />
 </head>
 <body class="text-white min-h-screen flex flex-col">
   {enableSnowfall && <SnowScene snowbank={snowbank} />}
