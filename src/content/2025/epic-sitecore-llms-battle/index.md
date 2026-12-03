@@ -2,6 +2,7 @@
 title: "Epic Sitecore LLMs Battle: Anthropic vs OpenAI vs DeepSeek vs Google vs xAI"
 author: "Anton Tishchenko"
 pubDate: 2025-12-02T00:00:00-05:00
+updatedDate: 2026-11-21T00:13:10-05:00
 description: "Five AI vendors compete in Sitecore tasks and trivia. See which LLM takes the crown."
 authorImage: "@/assets/authors/anton-tishchenko.jpg"
 authorUrl: "https://www.linkedin.com/in/anton-tishchenko/"

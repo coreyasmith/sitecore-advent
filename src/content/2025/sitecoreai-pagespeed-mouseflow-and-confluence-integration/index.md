@@ -2,6 +2,7 @@
 title: "Practical SitecoreAI Extensions: A POC Guide to PageSpeed, Mouseflow, and Atlassian Confluence Integration"
 author: "Koen Heye"
 pubDate: 2025-12-15T00:00:00-05:00
+updatedDate: 2026-11-20T13:51:16-05:00
 description: "Extend SitecoreAI with custom integrations for PageSpeed, Mouseflow, & Confluence."
 authorImage: "@/assets/authors/koen-heye.jpg"
 authorUrl: "https://www.linkedin.com/in/koenheye"

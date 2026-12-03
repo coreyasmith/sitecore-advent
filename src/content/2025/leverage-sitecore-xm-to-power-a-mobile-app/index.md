@@ -2,6 +2,7 @@
 title: "How I Managed to Leverage Sitecore XM to Power a Mobile App Back End System"
 author: "Vincent Lui"
 pubDate: 2025-12-20T00:00:00-05:00
+updatedDate: 2026-11-21T00:13:10-05:00
 description: "Learn how to build a mobile app back end powered by Sitecore XM using webhooks and GraphQL APIs."
 authorImage: "@/assets/authors/vincent-lui.jpg"
 authorUrl: "https://www.linkedin.com/in/vincent-lui-2188661/"
